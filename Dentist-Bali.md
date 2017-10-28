@@ -11,3 +11,11 @@ I specialise in helping local websites rank for major search terms, even for som
 
 I have been working with the bali Dentist crew located in Seminyak, Kerobokan, Kuta on organic search and google paid adwords and they are pretty happy with the results. 
 I now want to add more value to show them i am able to get more results so that maybe i can takeover the digital marketing for their anti-aging section too.
+
+# About Dentist Bali
+
+***
+
+![Dentist Bali](https://image.prntscr.com/image/VTEfI9ZvT5_7FankWGR1jQ.png)
+![Treatments](https://image.prntscr.com/image/1w3xn-QwRxKhLBBGQoFRjg.png)
+![Location](https://image.prntscr.com/image/c_QB7A6mSauO8lGjlzvPxw.png)
