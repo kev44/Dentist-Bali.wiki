@@ -14,8 +14,10 @@ I now want to add more value to show them i am able to get more results so that 
 
 # About Dentist Bali
 
-***
-
 ![Dentist Bali](https://image.prntscr.com/image/VTEfI9ZvT5_7FankWGR1jQ.png)
-![Treatments](https://image.prntscr.com/image/1w3xn-QwRxKhLBBGQoFRjg.png)
-![Location](https://image.prntscr.com/image/c_QB7A6mSauO8lGjlzvPxw.png)
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0> 
+<TR> 
+<TD>![Treatments](https://image.prntscr.com/image/1w3xn-QwRxKhLBBGQoFRjg.png)</TD> 
+<TD>![Location](https://image.prntscr.com/image/c_QB7A6mSauO8lGjlzvPxw.png)</TD> 
+</TR> 
+</TABLE>
