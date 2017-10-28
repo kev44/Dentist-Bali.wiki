@@ -15,9 +15,9 @@ I now want to add more value to show them i am able to get more results so that 
 # About Dentist Bali
 
 ![Dentist Bali](https://image.prntscr.com/image/VTEfI9ZvT5_7FankWGR1jQ.png)
-<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0> 
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 WIDTH=100%> 
 <TR> 
-<TD>![Treatments](https://image.prntscr.com/image/1w3xn-QwRxKhLBBGQoFRjg.png)</TD> 
-<TD>![Location](https://image.prntscr.com/image/c_QB7A6mSauO8lGjlzvPxw.png)</TD> 
+<TD WIDTH=50%><img src="https://image.prntscr.com/image/1w3xn-QwRxKhLBBGQoFRjg.png" alt="Treatments" /></TD> 
+<TD WIDTH=50%><img src="https://image.prntscr.com/image/c_QB7A6mSauO8lGjlzvPxw.png" alt="Location" /></TD> 
 </TR> 
 </TABLE>
