@@ -1,1 +1,1 @@
-Visit [Bali Dentist](http://www.kutabalidentist.com/)
+Visit [Bali Dentist](http://www.kutabalidentist.com/). For Immediate Appointment, call: ​+62 859 537 88306
