@@ -14,6 +14,7 @@ I now want to add more value to show them i am able to get more results so that 
 
 # About Dentist Bali
 >Cosmetic Dentist; Aesthetic Dentist; Regular Dentist; Orthodontics Dentist - One stop Dental Care Clinic in Bali
+
 ![Dentist Bali](https://image.prntscr.com/image/VTEfI9ZvT5_7FankWGR1jQ.png)
 <TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 WIDTH=100%> 
 <TR> 
